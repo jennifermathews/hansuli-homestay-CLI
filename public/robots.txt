@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /assets/
+
+Sitemap: https://hansulihomestay.com/sitemap.xml
+
+# Hansuli Homestay - Sari Village, Chopta, Ukhimath, Rudraprayag, Uttarakhand
