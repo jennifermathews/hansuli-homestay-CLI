@@ -25,7 +25,7 @@ export const hotelRooms: Room[] = [
     },
     feature: { en: 'Deluxe Room with Mountain View', hi: 'पहाड़ी दृश्य के साथ डीलक्स कमरा' },
     maxOccupancy: 2,
-    pricing: { roomOnly: 3499, withBreakfast: 3700, withMeals: 3999 },
+    pricing: { roomOnly: 4000, withBreakfast: 4200, withMeals: 4500 },
     images: [
       '/rooms-iamges-repos/1-blulaq-room/WhatsApp_Unknown_2026-03-20_at_15.30.39/WhatsApp_Image_2026-02-13_at_17.11.53.jpeg',
       '/rooms-iamges-repos/1-blulaq-room/WhatsApp_Unknown_2026-03-20_at_15.30.39/WhatsApp_Image_2026-02-13_at_17.11.53_(1).jpeg',
@@ -45,7 +45,7 @@ export const hotelRooms: Room[] = [
     },
     feature: { en: 'Deluxe Room with Balcony & Valley View', hi: 'बालकनी और घाटी दृश्य के साथ डीलक्स कमरा' },
     maxOccupancy: 2,
-    pricing: { roomOnly: 3500, withBreakfast: 3700, withMeals: 4000 },
+    pricing: { roomOnly: 4000, withBreakfast: 4200, withMeals: 4499 },
     images: [
       '/rooms-iamges-repos/2-Nathuli_Deluxe_Room-with_Balcony-Sea-view_/images/WhatsApp_Image_2026-02-13_at_17.13.14.jpeg',
       '/rooms-iamges-repos/2-Nathuli_Deluxe_Room-with_Balcony-Sea-view_/images/WhatsApp_Image_2026-02-13_at_17.13.14_(1).jpeg',
@@ -64,7 +64,7 @@ export const hotelRooms: Room[] = [
     },
     feature: { en: 'Luxury Room with Attached Bathroom', hi: 'संलग्न बाथरूम के साथ लक्ज़री कमरा' },
     maxOccupancy: 3,
-    pricing: { roomOnly: 5000, withBreakfast: 5200, withMeals: 5500 },
+    pricing: { roomOnly: 5500, withBreakfast: 5800, withMeals: 6400 },
     images: [
       '/rooms-iamges-repos/GulbandLuxury_RoomwithAttachedBathroom_/WhatsApp_Image_2026-02-13_at_17.14.18.jpeg',
       '/rooms-iamges-repos/GulbandLuxury_RoomwithAttachedBathroom_/WhatsApp_Image_2026-02-13_at_17.14.18_(1).jpeg',
@@ -83,7 +83,7 @@ export const hotelRooms: Room[] = [
     },
     feature: { en: 'Luxury Room with Mountain View', hi: 'पहाड़ी दृश्य के साथ लक्ज़री कमरा' },
     maxOccupancy: 3,
-    pricing: { roomOnly: 5000, withBreakfast: 5200, withMeals: 5500 },
+    pricing: { roomOnly: 5500, withBreakfast: 5800, withMeals: 6400 },
     images: [
       '/rooms-iamges-repos/DhaguliLuxury_Roomwith_MountainView/WhatsApp_Image_2026-02-13_at_17.15.24.jpeg',
       '/rooms-iamges-repos/DhaguliLuxury_Roomwith_MountainView/WhatsApp_Image_2026-02-13_at_17.15.24_(1).jpeg',
