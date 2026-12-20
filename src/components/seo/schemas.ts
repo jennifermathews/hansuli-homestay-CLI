@@ -15,9 +15,9 @@ export const localBusinessSchema = {
   image: [
     `${SITE_URL}/home/hero-background.jpg`,
     `${SITE_URL}/home/welcome.webp`,
-    `${SITE_URL}/logo.jpeg`,
+    `${SITE_URL}/updated-logo.jpeg`,
   ],
-  logo: `${SITE_URL}/logo.jpeg`,
+  logo: `${SITE_URL}/updated-logo.jpeg`,
   priceRange: '1400-5500',
   currenciesAccepted: 'INR',
   paymentAccepted: 'Cash, UPI',
